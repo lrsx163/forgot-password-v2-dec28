@@ -6,7 +6,8 @@
 
 The Combo I Won't Relive — a one-line excuse for forgetting your password
 again, entered in make.fun's "Forgot Your Password Again: The One-Line
-Excuse". `main.py` writes the line to `/output/entry.txt`.
+Excuse". `main.py` writes the line to `/output/entry.txt` (106 characters,
+inside the 140-character gate).
 
 ## Run it
 
